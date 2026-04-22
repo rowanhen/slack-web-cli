@@ -1,10 +1,10 @@
 {
-  "name": "my-cli",
+  "name": "slack-web-cli",
   "version": "0.1.0",
-  "description": "A CLI tool",
+  "description": "A CLI for the Slack Web API",
   "type": "module",
   "bin": {
-    "my-cli": "dist/cli.js"
+    "slack-web-cli": "dist/cli.js"
   },
   "files": [
     "dist"
@@ -21,6 +21,7 @@
   },
   "dependencies": {
     "@clack/prompts": "^0.9.0",
+    "@slack/web-api": "^7.0.0",
     "commander": "^12.1.0",
     "picocolors": "^1.1.0"
   },
